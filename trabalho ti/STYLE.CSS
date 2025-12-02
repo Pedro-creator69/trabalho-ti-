@@ -1,0 +1,8 @@
+body { font-family: Arial, sans-serif; margin: 40px; }
+h1 { text-align: center; }
+form { margin-bottom: 20px; }
+input, button { padding: 8px; margin: 5px; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border: 1px solid #ccc; padding: 8px; text-align: center; }
+.edit-btn { background-color: #ffcc00; }
+.delete-btn { background-color: #ff4444; color: white; }
